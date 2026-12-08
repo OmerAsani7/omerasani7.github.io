@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DentalDesk</title>
-<meta name="claude:search" content="Landing page for DentalDesk, a Windows desktop program for dental clinics: patients, medical alerts, tooth chart, treatment plans, appointments, cash desk, encrypted data and backups. Albanian first with an English switch. Deep teal hero with real screenshots of the app, feature sections, security, requirements, questions and a contact call to action.">
+<meta name="claude:search" content="Landing page for DentalDesk, a Windows desktop program for dental clinics: patients, medical alerts, tooth chart, treatment plans, appointments, cash desk, encrypted data and backups. Albanian first with an English switch. Deep teal hero with real screenshots of the app, feature sections, security, an offer with a free trial and founding-clinic places, requirements, questions, contact and a link to the privacy page.">
 <meta name="description" content="DentalDesk: programi për klinikën dentare në një kompjuter Windows. Pacientët, skema e dhëmbëve, takimet dhe arka, të enkriptuara dhe pa nevojë për internet.">
 <link rel="icon" href="img/icon.png">
 <meta property="og:title" content="DentalDesk: programi për klinikën dentare">
@@ -12,111 +12,7 @@
 <meta property="og:image" content="https://omerasani7.github.io/img/og.png">
 <meta property="og:url" content="https://omerasani7.github.io/">
 <meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-/* VOICE calm, clinical, trustworthy: a product page a clinic owner reads in two minutes
-   IDEA the app itself: its teal, its tooth icon, its real screens with made-up patients
-   PICTURE the real dashboard in a window frame, with the tooth chart card laid over it
-   COLOUR deep teal ground in the hero and closing band, white sections, mint tint, the app's teal #087e88, alert red only where the app uses it
-   TYPE Plus Jakarta Sans for titles, Inter for text
-   LAYOUT laptop: title and actions across the top, screenshot full width beneath; phone: stacked, picture inside first screen */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1a1c);--ink:light-dark(#0e2326,#e6f2f1);--soft:light-dark(#4a6164,#a9c0bf);--line:light-dark(#dce8e7,#1f3437);--tint:light-dark(#eef8f6,#10272a);--teal:#087e88;--tealink:light-dark(#066a73,#5fd1cf);--deep:#05393e;--deeper:#032a2e;--mint:#9be7dc;--red:#c0392b}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:76px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Segoe UI",Arial,sans-serif;overflow-x:clip}
-img{max-width:100%;height:auto;display:block}
-a{color:var(--tealink)}
-h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,"Segoe UI",sans-serif;letter-spacing:-.02em;line-height:1.08;text-wrap:balance;margin:0}
-h1{font-size:clamp(34px,5vw,56px);font-weight:800}
-h2{font-size:clamp(28px,3.4vw,40px);font-weight:800}
-h3{font-size:20px;font-weight:700;line-height:1.25}
-p{margin:0}
-.wrap{max-width:1240px;margin:0 auto}
-.band{padding-block:clamp(48px,6vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-html[data-lang=sq] [lang=en]{display:none!important}
-html[data-lang=en] [lang=sq]{display:none!important}
-.draft{background:#fff3c4;color:#5a4300;font-size:14px;text-align:center;padding:8px 16px}
-header{position:sticky;top:0;z-index:20;background:var(--deeper);color:#fff;padding:12px max(5vw,16px)}
-header .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:800 20px "Plus Jakarta Sans",sans-serif;margin-right:auto}
-.brand img{width:34px;height:34px;border-radius:9px}
-header nav{display:flex;gap:18px;flex-wrap:wrap}
-header nav a{color:#cfe9e6;text-decoration:none;font-size:15px}
-header nav a:hover{color:#fff}
-.lang{display:flex;border:1px solid #2f6a6e;border-radius:10px;overflow:hidden}
-.lang button{background:none;border:0;color:#cfe9e6;font:600 14px Inter,sans-serif;padding:8px 12px;min-height:40px;cursor:pointer}
-.lang button[aria-pressed=true]{background:var(--mint);color:var(--deeper)}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:12px;font:600 16px Inter,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
-.btn.main{background:var(--mint);color:var(--deeper)}
-.btn.main:hover{background:#b8f0e8}
-.btn.ghost{border-color:#3d7f83;color:#fff}
-.btn.ghost:hover{border-color:var(--mint)}
-.btn:focus-visible,.lang button:focus-visible,a:focus-visible{outline:3px solid #ffd166;outline-offset:2px}
-.hero{background:linear-gradient(180deg,var(--deeper),var(--deep) 70%,var(--deep));color:#fff;padding-bottom:0}
-.hero .top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px 56px;align-items:end}
-.hero .lead{font-size:18px;color:#cfe9e6;max-width:34em}
-.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.hero .tag{color:var(--mint);font:600 16px Inter,sans-serif;margin-bottom:14px}
-.shot{position:relative;margin-top:clamp(36px,5vw,64px)}
-.win{background:#fff;border-radius:14px 14px 0 0;box-shadow:0 -1px 0 #ffffff22,0 30px 60px #00000040;overflow:hidden}
-.win .bar{height:30px;background:#e9eff0;display:flex;align-items:center;gap:7px;padding:0 12px}
-.win>img{width:100%;aspect-ratio:16/8.6;object-fit:cover;object-position:top left}
-.win .bar i{width:11px;height:11px;border-radius:50%;background:#c7d3d4}
-.float{position:absolute;right:-1%;bottom:8%;width:min(46%,520px);border-radius:14px;box-shadow:0 24px 50px #00000045;border:1px solid #d7e4e3;overflow:hidden;background:#fff}
-.facts{background:var(--tint);border-bottom:1px solid var(--line)}
-.facts ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:24px}
-.facts li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start}
-.facts b{display:block;font-size:16px}
-.facts span{color:var(--soft);font-size:15px}
-.ico{width:40px;height:40px;border-radius:11px;background:var(--teal);display:grid;place-items:center}
-.ico svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.intro{max-width:46em;margin-bottom:clamp(32px,4vw,56px)}
-.intro p{color:var(--soft);font-size:18px;margin-top:14px}
-.feat{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);align-items:center;padding-block:clamp(28px,4vw,48px);border-top:1px solid var(--line)}
-.feat.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
-.feat.flip .txt{order:2}
-.feat .txt p{color:var(--soft);margin-top:12px}
-.feat ul{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:8px}
-.feat li{padding-left:28px;position:relative}
-.feat li::before{content:"";position:absolute;left:4px;top:.55em;width:12px;height:7px;border-left:2.5px solid var(--teal);border-bottom:2.5px solid var(--teal);transform:rotate(-45deg)}
-.pic{border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 14px 34px #05393e1f;background:#fff}
-.pair{display:grid;gap:16px}
-.sec{background:var(--deep);color:#fff}
-.sec .intro p{color:#cfe9e6}
-.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.card{background:#ffffff0d;border:1px solid #ffffff22;border-radius:14px;padding:22px}
-.card h3{color:#fff}
-.card p{color:#cfe9e6;margin-top:8px;font-size:15px}
-.card .ico{background:var(--mint);margin-bottom:14px}
-.card .ico svg{stroke:var(--deeper)}
-.honest{margin-top:24px;color:#cfe9e6;font-size:15px;max-width:60em}
-.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;margin:0;padding:0}
-.steps li{border-top:4px solid var(--teal);padding-top:16px}
-.steps li::before{counter-increment:s;content:counter(s);font:800 40px "Plus Jakarta Sans",sans-serif;color:var(--tealink);display:block;line-height:1;margin-bottom:10px}
-.steps p{color:var(--soft);margin-top:8px}
-.req{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);margin-top:clamp(40px,5vw,64px);background:var(--tint);border-radius:16px;padding:clamp(20px,3vw,36px)}
-.req ul{margin:12px 0 0;padding-left:20px;display:grid;gap:6px}
-details{border-bottom:1px solid var(--line);padding:16px 0}
-details summary{cursor:pointer;font:700 18px "Plus Jakarta Sans",sans-serif;list-style-position:outside;min-height:28px}
-details p{color:var(--soft);margin-top:10px;max-width:62em}
-.faq{max-width:900px}
-.cta{background:var(--deeper);color:#fff;text-align:left}
-.cta .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
-.cta p{color:#cfe9e6;margin-top:12px;font-size:18px}
-.contact{background:#ffffff10;border:1px solid #ffffff2a;border-radius:16px;padding:24px;display:grid;gap:14px}
-.contact .row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid #ffffff1f;padding-bottom:10px}
-.contact .row>span{color:#9fc9c5}
-.contact .row a{color:#fff;font-weight:600;white-space:nowrap}
-footer{background:var(--deeper);color:#9fc9c5;font-size:14px;border-top:1px solid #ffffff1a;padding:20px max(5vw,16px)}
-footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
-@media(max-width:900px){.hero .top,.feat,.feat.flip,.cta .wrap,.req{grid-template-columns:minmax(0,1fr)}.feat.flip .txt{order:0}.grid3,.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}header nav{display:none}}
-@media(max-width:600px){.grid3,.steps{grid-template-columns:minmax(0,1fr)}.float{position:static;width:auto;margin:12px 0 0}.win .bar{height:20px}.hero .lead{font-size:17px}}
-@media(prefers-reduced-motion:no-preference){.float{animation:rise .9s ease-out .2s both}@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}}
-</style>
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
 
@@ -127,6 +23,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
       <a href="#vecorite"><span lang="sq">Veçoritë</span><span lang="en">Features</span></a>
       <a href="#siguria"><span lang="sq">Siguria</span><span lang="en">Security</span></a>
       <a href="#fillimi"><span lang="sq">Si fillohet</span><span lang="en">Getting started</span></a>
+      <a href="#oferta"><span lang="sq">Oferta</span><span lang="en">Offer</span></a>
       <a href="#pyetje"><span lang="sq">Pyetje</span><span lang="en">Questions</span></a>
     </nav>
     <div class="lang" role="group" aria-label="Gjuha / Language">
@@ -149,7 +46,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
         <p class="lead" lang="sq">Pacientët, alarmet mjekësore, skema e dhëmbëve, takimet dhe arka në shqip. Të dhënat qëndrojnë të enkriptuara në kompjuterin e klinikës dhe programi punon edhe pa internet.</p>
         <p class="lead" lang="en">Patients, medical alerts, the tooth chart, appointments and the cash desk, in Albanian or English. The data stays encrypted on the clinic's own computer, and the program works without internet.</p>
         <div class="acts">
-          <a class="btn main" href="#kontakt"><span lang="sq">Kërkoni një demonstrim</span><span lang="en">Ask for a demo</span></a>
+          <a class="btn main" href="mailto:contact.codefly@gmail.com?subject=DentalDesk%20-%20prov%C3%AB%20falas"><span lang="sq">Kërkoni provën falas</span><span lang="en">Request the free trial</span></a>
           <a class="btn ghost" href="#vecorite"><span lang="sq">Shihni programin</span><span lang="en">See the program</span></a>
         </div>
       </div>
@@ -241,6 +138,22 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
   </div>
 </section>
 
+<!--
+  TESTIMONIAL: hidden until filled in.
+  To show it: 1) replace [CITATI NGA KLINIKA], [EMRI I DENTISTIT] and [EMRI I KLINIKËS] below,
+  2) delete the word  hidden  from the next line (so it starts: <section class="band quote" id="pervoja">).
+-->
+<section class="band quote" id="pervoja" hidden>
+  <div class="wrap">
+    <h2 lang="sq">Çfarë thonë klinikat</h2>
+    <h2 lang="en">What clinics say</h2>
+    <figure class="qcard">
+      <blockquote>[CITATI NGA KLINIKA]</blockquote>
+      <figcaption><b>[EMRI I DENTISTIT]</b><span>[EMRI I KLINIKËS], Gostivar</span></figcaption>
+    </figure>
+  </div>
+</section>
+
 <section class="band sec" id="siguria">
   <div class="wrap">
     <div class="intro">
@@ -288,7 +201,39 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
   </div>
 </section>
 
-<section class="band" id="pyetje" style="padding-top:0">
+<section class="band offer" id="oferta">
+  <div class="wrap">
+    <div class="intro">
+      <h2 lang="sq">Çmimi sipas klinikës – na kontaktoni</h2>
+      <h2 lang="en">Pricing per clinic – contact us</h2>
+      <p lang="sq">Çdo klinikë merr ofertën e vet. Na shkruani ose na telefononi dhe ju tregojmë çmimin.</p>
+      <p lang="en">Each clinic gets its own offer. Write or call us and we'll tell you the price.</p>
+    </div>
+    <div class="offers">
+      <div class="ocard trial">
+        <h3 lang="sq">Provë falas 1 muaj</h3>
+        <h3 lang="en">Free 1-month trial</h3>
+        <p lang="sq">Provojeni DentalDesk në klinikën tuaj për një muaj, pa pagesë dhe pa detyrim.</p>
+        <p lang="en">Try DentalDesk in your clinic for one month, free and with no obligation.</p>
+        <a class="btn solid" href="mailto:contact.codefly@gmail.com?subject=DentalDesk%20-%20prov%C3%AB%20falas"><span lang="sq">Kërkoni provën falas</span><span lang="en">Request the free trial</span></a>
+        <p class="call"><span lang="sq">ose telefononi:</span><span lang="en">or call:</span> <a href="tel:+38972556121">+389 72 556 121</a></p>
+      </div>
+      <div class="ocard found">
+        <div class="seats" aria-hidden="true"><i></i><i></i><i></i></div>
+        <h3 lang="sq">Klinikat themeluese: 3 vende</h3>
+        <h3 lang="en">Founding clinics: 3 places</h3>
+        <p lang="sq">Tri klinikat e para që e nisin DentalDesk marrin:</p>
+        <p lang="en">The first 3 clinics to start with DentalDesk get:</p>
+        <ul lang="sq"><li>një çmim të veçantë</li><li>vitin e parë të përditësimeve dhe të mbështetjes falas</li></ul>
+        <ul lang="en"><li>a special price</li><li>the first year of updates and support free</li></ul>
+        <p lang="sq">Në këmbim, na jepni një mendim të shkurtër për DentalDesk, që mund ta publikojmë këtu.</p>
+        <p lang="en">In return, you give us a short testimonial that we can publish here.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="pyetje">
   <div class="wrap"><div class="faq">
     <h2 lang="sq" style="margin-bottom:12px">Pyetje të shpeshta</h2>
     <h2 lang="en" style="margin-bottom:12px">Common questions</h2>
@@ -296,7 +241,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
     <details><summary><span lang="sq">Ku ruhen të dhënat e pacientëve?</span><span lang="en">Where is the patient data kept?</span></summary><p lang="sq">Vetëm në kompjuterin e klinikës dhe në kopjet rezervë që ju vendosni, të enkriptuara. Nuk dërgohen në asnjë server.</p><p lang="en">Only on the clinic's computer and in the backups you choose, encrypted. They are not sent to any server.</p></details>
     <details><summary><span lang="sq">Çfarë ndodh nëse prishet kompjuteri?</span><span lang="en">What if the computer breaks?</span></summary><p lang="sq">Në kompjuterin e ri instaloni DentalDesk dhe rikthehen të dhënat nga kopja më e fundit në diskun USB, me fjalëkalimin e kopjeve.</p><p lang="en">Install DentalDesk on the new computer and restore the data from the latest backup on the USB disk, with the backup password.</p></details>
     <details><summary><span lang="sq">A mund të punojnë disa persona?</span><span lang="en">Can several people use it?</span></summary><p lang="sq">Po, në të njëjtin kompjuter, secili me llogarinë e vet dhe rolin e vet: administrator, dentist ose recepsionist.</p><p lang="en">Yes, on the same computer, each with their own account and role: administrator, dentist or receptionist.</p></details>
-    <details><summary><span lang="sq">Sa kushton?</span><span lang="en">How much does it cost?</span></summary><p lang="sq">Na kontaktoni dhe ju tregojmë çmimin për klinikën tuaj.</p><p lang="en">Contact us and we'll tell you the price for your clinic.</p></details>
+    <details><summary><span lang="sq">Sa kushton?</span><span lang="en">How much does it cost?</span></summary><p lang="sq">Çmimi caktohet sipas klinikës, prandaj na kontaktoni. Mund ta provoni falas për 1 muaj. Tri klinikat e para marrin një çmim të veçantë dhe vitin e parë të përditësimeve dhe të mbështetjes falas.</p><p lang="en">The price is set per clinic, so please contact us. You can try it free for 1 month. The first 3 clinics get a special price and the first year of updates and support free.</p></details>
   </div></div>
 </section>
 
@@ -305,38 +250,36 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
     <div>
       <h2 lang="sq">Shihni DentalDesk në klinikën tuaj.</h2>
       <h2 lang="en">See DentalDesk in your clinic.</h2>
-      <p lang="sq">Na shkruani ose na telefononi për një demonstrim. Ju tregojmë programin me pacientë të sajuar.</p>
-      <p lang="en">Write or call us for a demo. We'll show you the program with made-up patients.</p>
+      <p lang="sq">Na shkruani ose na telefononi për provën falas njëmujore ose për një demonstrim me pacientë të sajuar.</p>
+      <p lang="en">Write or call us for the free 1-month trial, or for a demo with made-up patients.</p>
+      <p class="who" lang="sq">DentalDesk zhvillohet nga CodeFly, Gostivar, Maqedoni e Veriut.</p>
+      <p class="who" lang="en">DentalDesk is developed by CodeFly, Gostivar, North Macedonia.</p>
     </div>
     <div class="contact">
       <div class="row"><span>Email</span><a href="mailto:contact.codefly@gmail.com">contact.codefly@gmail.com</a></div>
       <div class="row"><span lang="sq">Telefon</span><span lang="en">Phone</span><a href="tel:+38972556121">+389 72 556 121</a></div>
-      <a class="btn main" href="mailto:contact.codefly@gmail.com?subject=DentalDesk%20demo" style="justify-content:center"><span lang="sq">Kërkoni një demonstrim</span><span lang="en">Ask for a demo</span></a>
+      <a class="btn main" href="mailto:contact.codefly@gmail.com?subject=DentalDesk%20-%20prov%C3%AB%20falas" style="justify-content:center"><span lang="sq">Kërkoni provën falas</span><span lang="en">Request the free trial</span></a>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <span>© 2026 DentalDesk</span>
-    <span lang="sq">Pacientët në foto janë të sajuar.</span><span lang="en">Patients shown in pictures are made up.</span>
+    <div class="fwho">
+      <span>© 2026 DentalDesk</span>
+      <span lang="sq">DentalDesk zhvillohet nga CodeFly, Gostivar, Maqedoni e Veriut.</span><span lang="en">DentalDesk is developed by CodeFly, Gostivar, North Macedonia.</span>
+      <!-- REGISTRATION NUMBER: fill in the number and delete the word  hidden  to show it. -->
+      <span hidden><span lang="sq">Nr. i regjistrimit:</span><span lang="en">Registration no.:</span> [NUMRI I REGJISTRIMIT]</span>
+    </div>
+    <div class="flinks">
+      <a href="privacy.html"><span lang="sq">Privatësia</span><span lang="en">Privacy</span></a>
+      <a href="mailto:contact.codefly@gmail.com">contact.codefly@gmail.com</a>
+      <a href="tel:+38972556121">+389 72 556 121</a>
+      <span lang="sq">Pacientët në foto janë të sajuar.</span><span lang="en">Patients shown in pictures are made up.</span>
+    </div>
   </div>
 </footer>
 
-<script>
-{
-  const root = document.documentElement;
-  const set = (l) => {
-    root.dataset.lang = l; root.lang = l;
-    for (const b of document.querySelectorAll('.lang button')) b.setAttribute('aria-pressed', String(b.dataset.l === l));
-    try { localStorage.setItem('dd-lang', l); } catch (e) {}
-  };
-  let start = 'sq';
-  try { start = localStorage.getItem('dd-lang') || 'sq'; } catch (e) {}
-  if (location.hash === '#en') start = 'en';
-  set(start === 'en' ? 'en' : 'sq');
-  for (const b of document.querySelectorAll('.lang button')) b.addEventListener('click', () => set(b.dataset.l));
-}
-</script>
+<script src="js/lang.js"></script>
 </body>
 </html>
